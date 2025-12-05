@@ -175,6 +175,7 @@
             Controls.Add(groupBoxInput_MMS);
             Controls.Add(groupBoxResult_MMS);
             Controls.Add(groupBoxTask_MMS);
+            MaximizeBox = false;
             Name = "FormMain";
             Text = "Спринт 6 | Таск 1 | Вариант 11 | Малькова М. С.";
             groupBoxTask_MMS.ResumeLayout(false);
