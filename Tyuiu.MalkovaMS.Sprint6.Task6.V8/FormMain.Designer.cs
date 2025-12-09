@@ -79,6 +79,7 @@
             // 
             // buttonDone_MMS
             // 
+            buttonDone_MMS.Enabled = false;
             buttonDone_MMS.Image = (Image)resources.GetObject("buttonDone_MMS.Image");
             buttonDone_MMS.Location = new Point(178, 12);
             buttonDone_MMS.Name = "buttonDone_MMS";
@@ -121,11 +122,12 @@
             // 
             // textBoxTask_MMS
             // 
-            textBoxTask_MMS.Location = new Point(6, 30);
+            textBoxTask_MMS.Dock = DockStyle.Fill;
+            textBoxTask_MMS.Location = new Point(3, 27);
             textBoxTask_MMS.Multiline = true;
             textBoxTask_MMS.Name = "textBoxTask_MMS";
             textBoxTask_MMS.ReadOnly = true;
-            textBoxTask_MMS.Size = new Size(1267, 75);
+            textBoxTask_MMS.Size = new Size(1291, 81);
             textBoxTask_MMS.TabIndex = 0;
             textBoxTask_MMS.Text = resources.GetString("textBoxTask_MMS.Text");
             // 
@@ -163,7 +165,7 @@
             // panelRight_MMS
             // 
             panelRight_MMS.Controls.Add(groupBoxOutPut_MMS);
-            panelRight_MMS.Dock = DockStyle.Right;
+            panelRight_MMS.Dock = DockStyle.Fill;
             panelRight_MMS.Location = new Point(687, 218);
             panelRight_MMS.Name = "panelRight_MMS";
             panelRight_MMS.Size = new Size(610, 355);
@@ -220,7 +222,7 @@
             Controls.Add(panelTop_MMS);
             Name = "FormMain";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Спринт 6 | Таск 6 | Вариант 0 | Малькова М. С.";
+            Text = "Спринт 6 | Таск 6 | Вариант 8 | Малькова М. С.";
             panelTop_MMS.ResumeLayout(false);
             panelTask_MMS.ResumeLayout(false);
             groupBoxTask_MMS.ResumeLayout(false);
